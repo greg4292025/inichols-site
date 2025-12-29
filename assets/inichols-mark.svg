@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="white"/>
+  <!-- i -->
+  <circle cx="130" cy="140" r="55" fill="#F4B400"/>
+  <rect x="90" y="180" width="80" height="270" rx="0" fill="#F4B400"/>
+  <rect x="122" y="180" width="16" height="20" fill="#F4B400"/>
+  <!-- N -->
+  <path fill="#111111" d="
+    M170 170
+    H250
+    L320 280
+    V170
+    H440
+    V450
+    H360
+    L290 340
+    V450
+    H170
+    Z
+  "/>
+  <!-- small cut to sharpen diagonal -->
+  <path fill="white" d="M250 170 H290 L360 280 H320 Z"/>
+</svg>

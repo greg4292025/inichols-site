@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Thanks | iNichols</title>
+<link rel="icon" href="/assets/favicon.ico">
+<style>
+  :root {
+    --black: #111111;
+    --yellow: #F4B400;
+    --gray: #6B7280;
+    --light-gray: #E5E7EB;
+    --white: #FFFFFF;
+  }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--white);
+    color: var(--black);
+    min-height: 100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding: 24px;
+  }
+  .card {
+    max-width: 680px;
+    border: 1px solid var(--light-gray);
+    border-radius: 18px;
+    padding: 36px 28px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+  }
+  .mark { width: 120px; height: 120px; display:block; margin:0 auto 14px; }
+  h1 {
+    margin: 10px 0 8px;
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+  p { margin: 0 0 18px; color: var(--gray); font-size: 1.05rem; }
+  a.button {
+    display:inline-block;
+    padding: 14px 18px;
+    border-radius: 999px;
+    background: var(--yellow);
+    color: var(--black);
+    text-decoration: none;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  a.button:hover { filter: brightness(0.95); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <img class="mark" src="/assets/inichols-mark.svg" alt="iNichols logo">
+    <h1>Message received</h1>
+    <p>Thanks — I’ll get back to you soon.</p>
+    <a class="button" href="/">Back to iNichols</a>
+  </div>
+</body>
+</html>
